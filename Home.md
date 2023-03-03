@@ -16,10 +16,10 @@ Activate the virtual environment by running the following command:
 _On Windows:_  
 `.\env\Scripts\activate`  
 
-_On macOS or Linux:_
+_On macOS or Linux:_  
 `source env/bin/activate`  
 
-Install the required packages by running the following command:
+Install the required packages by running the following command:  
 `pip install -r requirements.txt`  
 
 ### Usage  
